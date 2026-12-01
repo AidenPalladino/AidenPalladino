@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.png" alt="Aiden Palladino — Cybersecurity Student, SOC & Security Operations" width="100%">
+  <img src="banner.png" alt="Aiden Palladino: Cybersecurity Student, SOC & Security Operations" width="100%">
 </p>
 
 <p align="center">
@@ -13,7 +13,9 @@ Cybersecurity student at USF (Bellini College), graduating December 2027. Intere
 ## Projects
 
 - [AWS Labs](https://github.com/AidenPalladino/aws-labs): three AWS Academy labs: building a VPC with a web server, restricting access with security groups and NACLs, and alerting on account activity with CloudTrail and CloudWatch
-- **Detection Labs** — a Wazuh SIEM that catches an SSH brute-force from endpoint to dashboard alert, SSH brute-force detection validated against a live Hydra attack, a Suricata IDS with a custom rule tested on my own traffic, and a SHA-256 file integrity monitor: [Wazuh SIEM Lab](https://github.com/AidenPalladino/wazuh-siem-lab) &middot; [SSH Brute-Force Detector](https://github.com/AidenPalladino/ssh-bruteforce-detector) &middot; [Suricata IDS Lab](https://github.com/AidenPalladino/suricata-ids-lab) &middot; [File Integrity Monitor](https://github.com/AidenPalladino/file-integrity-monitor)
+- [Wazuh SIEM Lab](https://github.com/AidenPalladino/wazuh-siem-lab): a Wazuh SIEM with a Kali endpoint, where I ran an SSH brute-force attack and followed it from the endpoint to a MITRE-mapped dashboard alert
+- [Phishing Email Analyzer](https://github.com/AidenPalladino/phishing-analyzer): a Python and Streamlit tool that triages a suspicious email with rule-based checks plus a local AI second opinion (Ollama), with tests
+- [Detection Labs](https://github.com/AidenPalladino/detection-labs): three small labs: a Python SSH brute-force detector checked against a live Hydra attack, a Suricata IDS with a custom rule, and a SHA-256 file integrity monitor
 - [HTB Write-ups](https://github.com/AidenPalladino/HTB-Writeups): Hack The Box machine and Academy module write-ups
 
 ## Other
